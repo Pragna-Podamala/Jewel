@@ -1,0 +1,203 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Space+Grotesk:wght@300;400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+.w2{background:#fafaf8;color:#111;font-family:'Space Grotesk',sans-serif;font-weight:300}
+.nav2{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#111}
+.logo2{font-family:'Playfair Display',serif;font-size:18px;letter-spacing:2px;color:#fff;font-weight:700}
+.logo2 sub{font-size:9px;letter-spacing:3px;color:#c9a96e;font-family:'Space Grotesk',sans-serif;font-weight:300;vertical-align:middle;margin-left:4px}
+.navlinks2{display:flex;gap:28px;font-size:11px;letter-spacing:2px;color:rgba(255,255,255,0.45);text-transform:uppercase}
+.nav-tag{font-size:10px;letter-spacing:1.5px;color:#c9a96e;border:0.5px solid rgba(201,169,110,0.4);padding:9px 18px;text-transform:uppercase}
+.ticker{background:#c9a96e;padding:10px 40px;display:flex;gap:40px;overflow:hidden}
+.tick-item{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#111;white-space:nowrap;font-weight:500}
+.hero2{padding:64px 40px 48px;background:#111;position:relative}
+.hero2-inner{max-width:640px}
+.hero2-eyebrow{font-size:10px;letter-spacing:3px;color:#c9a96e;text-transform:uppercase;margin-bottom:20px}
+.hero2-h1{font-family:'Playfair Display',serif;font-size:60px;line-height:1;font-weight:700;color:#fafaf8;margin-bottom:0}
+.hero2-h1 em{font-style:italic;color:#c9a96e}
+.hero2-sub{font-size:13px;line-height:1.9;color:rgba(250,250,248,0.5);max-width:460px;margin:24px 0 36px}
+.hero2-btns{display:flex;gap:14px;align-items:center}
+.hb1{background:#c9a96e;color:#111;font-size:11px;letter-spacing:2px;padding:15px 32px;border:none;font-family:'Space Grotesk',sans-serif;font-weight:500;cursor:pointer;text-transform:uppercase}
+.hb2{background:transparent;color:rgba(250,250,248,0.6);font-size:11px;letter-spacing:2px;padding:15px 0;font-family:'Space Grotesk',sans-serif;cursor:pointer;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px}
+.process{padding:48px 40px;background:#fafaf8;border-bottom:0.5px solid rgba(0,0,0,0.08)}
+.process-header{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:40px;align-items:end}
+.p-title{font-family:'Playfair Display',serif;font-size:36px;font-weight:400;line-height:1.1;color:#111}
+.p-title em{font-style:italic;color:#8a6a3a}
+.p-desc{font-size:13px;line-height:1.8;color:rgba(17,17,17,0.5)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:0.5px solid rgba(0,0,0,0.1)}
+.step{padding:28px 24px;border-right:0.5px solid rgba(0,0,0,0.1);position:relative}
+.step:last-child{border-right:none}
+.step-num{font-family:'Playfair Display',serif;font-size:40px;color:rgba(201,169,110,0.25);font-weight:700;line-height:1;margin-bottom:12px}
+.step-t{font-size:14px;font-weight:500;color:#111;margin-bottom:8px;letter-spacing:0.3px}
+.step-d{font-size:12px;line-height:1.7;color:rgba(17,17,17,0.5)}
+.work{padding:48px 40px;background:#111}
+.work-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}
+.work-t{font-family:'Playfair Display',serif;font-size:28px;font-weight:400;color:#fafaf8}
+.work-link{font-size:10px;letter-spacing:2px;color:#c9a96e;text-transform:uppercase}
+.work-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+.wcard{background:#1a1a18;padding:0;overflow:hidden}
+.wcard-art{height:200px;display:flex;align-items:center;justify-content:center;position:relative}
+.wcard-body{padding:16px 20px 20px}
+.wcard-category{font-size:9px;letter-spacing:2.5px;color:#c9a96e;text-transform:uppercase;margin-bottom:6px}
+.wcard-name{font-family:'Playfair Display',serif;font-size:17px;color:#fafaf8;font-weight:400;margin-bottom:4px}
+.wcard-type{font-size:11px;color:rgba(250,250,248,0.35)}
+.wcard-sm .wcard-art{height:130px}
+.manifesto{display:grid;grid-template-columns:1fr 1fr;min-height:220px}
+.mf-l{padding:48px 40px;background:#c9a96e}
+.mf-quote{font-family:'Playfair Display',serif;font-size:28px;font-style:italic;font-weight:400;color:#111;line-height:1.3}
+.mf-r{padding:48px 40px;background:#fafaf8;display:flex;flex-direction:column;justify-content:center}
+.mf-r-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#8a6a3a;margin-bottom:16px}
+.mf-r-text{font-size:13px;line-height:1.9;color:rgba(17,17,17,0.55);max-width:300px}
+.hire-bar{padding:40px;background:#111;display:flex;justify-content:space-between;align-items:center}
+.hire-text{font-family:'Playfair Display',serif;font-size:22px;color:#fafaf8;font-weight:400}
+.hire-text em{color:#c9a96e;font-style:italic}
+</style>
+<div class="w2">
+  <nav class="nav2">
+    <div class="logo2">Aurelis <sub>MEDIA</sub></div>
+    <div class="navlinks2">
+      <span>Work</span><span>Services</span><span>Process</span><span>Contact</span>
+    </div>
+    <div class="nav-tag">◆ Hiring Now</div>
+  </nav>
+
+  <div class="ticker">
+    <span class="tick-item">Content Strategy</span>
+    <span class="tick-item">◆</span>
+    <span class="tick-item">AI Product Shoots</span>
+    <span class="tick-item">◆</span>
+    <span class="tick-item">Meta Campaigns</span>
+    <span class="tick-item">◆</span>
+    <span class="tick-item">Brand Positioning</span>
+    <span class="tick-item">◆</span>
+    <span class="tick-item">Jewellery Marketing</span>
+    <span class="tick-item">◆</span>
+    <span class="tick-item">Desire-led Branding</span>
+  </div>
+
+  <div class="hero2">
+    <div class="hero2-inner">
+      <div class="hero2-eyebrow">◆ Jewellery Marketing Agency</div>
+      <h1 class="hero2-h1">Turn attention<br>into <em>desire.</em></h1>
+      <p class="hero2-sub">Marketing crafted exclusively for jewellery brands. We build content, campaigns and brand strategy that makes buyers enquire before they even ask the price.</p>
+      <div class="hero2-btns">
+        <button class="hb1">See Our Work</button>
+        <button class="hb2">Book a Free Audit →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="process">
+    <div class="process-header">
+      <div class="p-title">The Aurelis<br><em>way of working.</em></div>
+      <div class="p-desc">We don't run generic campaigns. Every brand gets a strategy built from their own comment section, their own buyers, their own story.</div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-t">Brand Audit</div>
+        <div class="step-d">We study your brand, your buyers, your comment section. Find the gap between how you look and how you need to look.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-t">Positioning</div>
+        <div class="step-d">Build a clear identity — price point, tone, story — so your brand feels premium before a buyer ever sees the product.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-t">Content Engine</div>
+        <div class="step-d">AI shoots, reels, carousels, ads — produced fully in-house. Consistent content without the cost of a studio.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-t">Launch & Scale</div>
+        <div class="step-d">Campaigns go live. We track, optimise and scale what works — and kill what doesn't.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="work">
+    <div class="work-header">
+      <div class="work-t">Recent Work</div>
+      <div class="work-link">View All Cases →</div>
+    </div>
+    <div class="work-grid">
+      <div class="wcard">
+        <div class="wcard-art" style="background:#1e1a14">
+          <svg width="180" height="180" viewBox="0 0 180 180">
+            <circle cx="90" cy="90" r="65" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.3"/>
+            <circle cx="90" cy="90" r="48" fill="none" stroke="#c9a96e" stroke-width="6" opacity="0.12"/>
+            <circle cx="90" cy="90" r="48" fill="none" stroke="#c9a96e" stroke-width="1" stroke-dasharray="3 5" opacity="0.7"/>
+            <circle cx="90" cy="30" r="6" fill="#c9a96e" opacity="0.9"/>
+            <circle cx="142" cy="62" r="4" fill="#c9a96e" opacity="0.6"/>
+            <circle cx="142" cy="118" r="4" fill="#c9a96e" opacity="0.6"/>
+            <circle cx="90" cy="150" r="6" fill="#c9a96e" opacity="0.9"/>
+            <circle cx="38" cy="118" r="4" fill="#c9a96e" opacity="0.6"/>
+            <circle cx="38" cy="62" r="4" fill="#c9a96e" opacity="0.6"/>
+            <circle cx="90" cy="90" r="16" fill="#c9a96e" opacity="0.18"/>
+            <polygon points="90,74 95,86 108,86 98,94 102,106 90,98 78,106 82,94 72,86 85,86" fill="#c9a96e" opacity="0.85"/>
+          </svg>
+        </div>
+        <div class="wcard-body">
+          <div class="wcard-category">Diamond Rings · Campaign</div>
+          <div class="wcard-name">Meera Jewels Rebrand</div>
+          <div class="wcard-type">Identity · Content · Meta Ads · 3× ROAS</div>
+        </div>
+      </div>
+      <div class="wcard wcard-sm">
+        <div class="wcard-art" style="background:#141818">
+          <svg width="100" height="120" viewBox="0 0 100 120">
+            <ellipse cx="50" cy="48" rx="18" ry="28" fill="none" stroke="#5da899" stroke-width="1.5" opacity="0.8"/>
+            <ellipse cx="50" cy="48" rx="11" ry="18" fill="#5da899" opacity="0.15"/>
+            <line x1="50" y1="76" x2="50" y2="108" stroke="#5da899" stroke-width="1.5" opacity="0.6"/>
+            <ellipse cx="50" cy="112" rx="14" ry="8" fill="none" stroke="#5da899" stroke-width="1" opacity="0.4"/>
+            <line x1="32" y1="48" x2="20" y2="38" stroke="#5da899" stroke-width="1" opacity="0.4"/>
+            <circle cx="16" cy="36" r="4" fill="#5da899" opacity="0.7"/>
+            <line x1="68" y1="48" x2="80" y2="38" stroke="#5da899" stroke-width="1" opacity="0.4"/>
+            <circle cx="84" cy="36" r="4" fill="#5da899" opacity="0.7"/>
+          </svg>
+        </div>
+        <div class="wcard-body">
+          <div class="wcard-category">Emerald · Earrings</div>
+          <div class="wcard-name">Riviera Drops Launch</div>
+          <div class="wcard-type">AI Shoot · Reels</div>
+        </div>
+      </div>
+      <div class="wcard wcard-sm">
+        <div class="wcard-art" style="background:#181418">
+          <svg width="100" height="120" viewBox="0 0 100 120">
+            <path d="M50 25 L38 55 L8 58 L32 80 L25 110 L50 96 L75 110 L68 80 L92 58 L62 55 Z" fill="none" stroke="#d4a0c0" stroke-width="1.5" opacity="0.8"/>
+            <path d="M50 38 L42 58 L20 61 L36 75 L31 95 L50 84 L69 95 L64 75 L80 61 L58 58 Z" fill="#d4a0c0" opacity="0.12"/>
+            <circle cx="50" cy="60" r="8" fill="#d4a0c0" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="wcard-body">
+          <div class="wcard-category">Gold + Ruby · Pendant</div>
+          <div class="wcard-name">Solstice Campaign</div>
+          <div class="wcard-type">Content · Ads</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="manifesto">
+    <div class="mf-l">
+      <div class="mf-quote">"Your comment section is the best market research you own — and most brands completely ignore it."</div>
+      <div style="margin-top:20px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(17,17,17,0.5)">— Aurelis Media</div>
+    </div>
+    <div class="mf-r">
+      <div class="mf-r-label">Why Aurelis</div>
+      <div class="mf-r-text">We only work with jewellery brands. That means every tool, template and tactic we have was built for your exact type of buyer — not adapted from a generic playbook.</div>
+      <div style="margin-top:24px;display:flex;gap:28px">
+        <div><div style="font-family:'Playfair Display',serif;font-size:28px;color:#8a6a3a;font-weight:400">34+</div><div style="font-size:10px;letter-spacing:1.5px;color:rgba(17,17,17,0.4);text-transform:uppercase;margin-top:3px">Brands</div></div>
+        <div><div style="font-family:'Playfair Display',serif;font-size:28px;color:#8a6a3a;font-weight:400">100%</div><div style="font-size:10px;letter-spacing:1.5px;color:rgba(17,17,17,0.4);text-transform:uppercase;margin-top:3px">Jewellery-only</div></div>
+        <div><div style="font-family:'Playfair Display',serif;font-size:28px;color:#8a6a3a;font-weight:400">3×</div><div style="font-size:10px;letter-spacing:1.5px;color:rgba(17,17,17,0.4);text-transform:uppercase;margin-top:3px">Avg. ROAS</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hire-bar">
+    <div class="hire-text">We're looking for a web designer who makes brands <em>feel expensive.</em></div>
+    <button class="hb1">DM Aurelis →</button>
+  </div>
+</div>
